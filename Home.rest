@@ -76,7 +76,7 @@ On a functional level this information is naturally contained by a relational da
 SQL language operating relational databases is likely to stay for a foreseen future so if the database layout is clear, in the future it will be possible to retrieve information from it even if the current software is not there anymore.
 So, ultimately, a proper underlying database should be preserved in a trustworthy way (backups, replication). 
 
-TRENPA draws from the wealth of previous research and development in the area of digital library systems. Though not a full implementation, the TRENPA architecture has roots in Kahn and Wilenskyâ€™s Framework for Distributed Digital Object Services [7]_.
+TRENPA draws from the wealth of previous research and development in the area of digital library systems. Though not a full implementation, the TRENPA architecture has roots in Kahn and Wilensky's Framework for Distributed Digital Object Services [7]_.
 
 
 Metadata
@@ -138,7 +138,7 @@ The OAIS reference model:
 * Provides the discipline necessary to maintain the accessibility of packages and the interpretation of the information they contain even across changes in technology and changes in representation standards. 
 * Clearly defines the roles of the actors (producers, consumers, managers) who interact with the archive. 
 * Identifies the necessary controls required to maintain reliable archive management. 
-* Identifies the documentation required to communicate the archiveâ€™s purpose and interactions to interested parties. 
+* Identifies the documentation required to communicate the archive's purpose and interactions to interested parties. 
 * Applies the chain of custody of archived packages to ensure that documents are not inappropriately tampered with. 
 
 TRENPA Data Model
@@ -183,11 +183,11 @@ The functional aspects of TRENPA can be summarized as follows:
 * A data model for basic organization of data is defined. 
 * Metadata  of various types is stored by the system. 
 * The system stores information about users of the system. Some users might not be humans but other computerized systems. 
-* While much of the effort is concerned with easing access to an institutionâ€™s digital material, simply allowing full public access is not always acceptable.  Additionally functions such as depositing and reviewing must be restricted to appropriate individuals. Hence the system includes an authorization function. 
+* While much of the effort is concerned with easing access to an institution's digital material, simply allowing full public access is not always acceptable.  Additionally functions such as depositing and reviewing must be restricted to appropriate individuals. Hence the system includes an authorization function. 
 * All relevant actions on the archive content should be logged together with detailed description of resulting change. 
 * The system must be able to accept incoming material (ingestion). 
 * Some communities may require that material or accompanying metadata entering the archive be checked or augmented by designated individuals. This process is called work-flow. 
-* In order that material in the archive may be cited and accessed using information in a citation globally unique persistent identifiers are assigned to archived objects (â€˜itemsâ€™). 
+* In order that material in the archive may be cited and accessed using information in a citation globally unique persistent identifiers are assigned to archived objects ('items'). 
 * End users should be able to explore and discover the contents of the repository. To this end, TRENPA must offer search and browse functions. 
 * TRENPA should enable diverse communities collaboration on ingestion, cataloguing, metadata enrichment (*crowd-sourcing*) together with tools for community moderation and content !!br0ken!! 
 * It should be possible to notify end users of the system when new content of interest to them appears in the archive, rather than requiring them to repeatedly access TRENPA to check this. TRENPA should offer an automatic e-mail alerting service (subscription). 
@@ -276,14 +276,11 @@ Papers/Research
 
 Acknowledgements
 ---------------
-
-* Bruna Colarossi - former Director of Sovrintendenza Archivistica within the Italian Ministry of Culture
+* Chögyal Namkhai Norbu
+* Bruna Colarossi - former Director of *Sovrintendenza Archivistica* within the Italian Ministry of Culture
 * Peter Horsman - Archive Sciences Professor at the University of Amsterdam and Government Consultant in relation to Archival Projects within the European Commission
 * Thornton Staples
 
 Author
 ------
-
 Kamil Selwa
-
-
