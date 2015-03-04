@@ -10,6 +10,8 @@ TRENPA
 
 It follows the best archival practices and complies to ISO 14721:2003 [19]_
 
+It is work in progress. TRENPA is in early beta stage. At this moment implements metadata storage and its administration. Furfther developement has to be done (see TODO)
+
 Vocabulary
 ----------
 
@@ -43,7 +45,6 @@ Policy
    * what it does not collect
    * who can use the material collected
 
-
 Person
    Broad definition of an individual or an institution *(like in law jargon)*
 
@@ -62,10 +63,8 @@ Digitization
 Dissemination
    Making available an archived item to the Consumer. Item may be transformed (transcoded) to meet broadcast necessities. [24]_
 
-
 Purpose
 -------
-
 *TRENPA* is born from necessity to manage Shang Shung Institute physical and digital archives. 
 Most archival software addresses or physical or digital Archive (Fedora, DSpace). 
 In the multimedia library physical media get digitalized, so a bridge and mutual reference between physical and digital objects are necessary. 
@@ -76,7 +75,7 @@ On a functional level this information is naturally contained by a relational da
 SQL language operating relational databases is likely to stay for a foreseen future so if the database layout is clear, in the future it will be possible to retrieve information from it even if the current software is not there anymore.
 So, ultimately, a proper underlying database should be preserved in a trustworthy way (backups, replication). 
 
-TRENPA draws from the wealth of previous research and development in the area of digital library systems. Though not a full implementation, the TRENPA architecture has roots in Kahn and Wilensky's Framework for Distributed Digital Object Services [7]_.
+TRENPA draws from the wealth of previous research and development in the area of digital library systems. Though not a full implementation, the TRENPA architecture has roots in Kahn and Wilensky's Framework for Distributed Digital Object Services [7]_. See Papers/Research
 
 Metadata
 --------
@@ -117,10 +116,8 @@ Event may posses time cues describing:
 * semantic - tag describing the *topic* of a given scene
 * situational - describes a change of situation
 
-
 OAIS
 ----
-
 Overall TRENPA architecture is based on the Consultative Committee for Space Data Systems Reference Model for an Open Archival Information System (OAIS). 
 OAIS is a reference model for long-term preservation of digital (and other) assets. While it does not specify the implementation or functional design, OAIS is an indispensable guide to creating an archive with an accepted set of roles, responsibilities and methods that encourage safe, long-term archival and access to critical government information.
 
@@ -133,8 +130,7 @@ Archival Information Package (AIP)
 Dissemination Information Package (DIP)
    is the information sent to a user when requested
 
-OAIS benefits
-The OAIS reference model:
+OAIS benefits. The OAIS reference model:
 
 * Is a well known and well understood model for long-term preservation. 
 * Provides the discipline necessary to maintain the accessibility of packages and the interpretation of the information they contain even across changes in technology and changes in representation standards. 
@@ -145,13 +141,10 @@ The OAIS reference model:
 
 TRENPA Data Model
 -----------------
-
 .. image:: https://docs.google.com/drawings/d/1VoPMuOl7ck9POkR2Ngc_m0nWLebLEEZkfTO9YiOO0dM/pub?w=934&amp;h=686
-
 
 TRENPA System Architecture
 --------------------------
-
 .. image:: https://docs.google.com/drawings/d/1VszGb4t6LAm3g6H931aQgtH1hPA9A3mOOUm0Imm2e2k/pub?w=960&amp;h=720
 TRENPA Platform System Scheme
 
@@ -216,7 +209,7 @@ TRENPA Digital Platform Architecture consist of:
    * **Dissemination Repository** - File server or cloud storage serving disseminated copies of Items. 
    * **Streaming Server** - Service allowing on-demand delivery of multimedia content to the customer. 
    * **Payment Gateway** - Third Party Service processing payments for TRENPA services. 
-   * **CMS** - Content Management System - front-end exposing archive content to the customer. It allows discovery, navigation, submission and collaboration.  *(crowd sourcing)* on archival content. 
+   * **CMS** - Content Management System - front-end exposing archive content to the customer. It allows discovery, navigation, submission and collaboration.  *(crowd sourcing)* collaboration on archival content. 
 
 
 Other Software
@@ -226,7 +219,6 @@ Must be mentioned that TRENPA is inspired and implements proved solutions which 
 
 Papers/Research
 ---------------
-
 .. [1] Arms, William Y.: Key Concepts in the Architecture of the Digital Library, D-Lib Magazine, July 1995. http://www.dlib.org/dlib/July95/07arms.html
 
 .. [2] Arms, William Y., Blanchi, Christophe, and Overly, Edward A.: An Architecture for Information in Digital Libraries, D-Lib Magazine, February 1997. http://www.dlib.org/dlib/february97/cnri/02arms1.html
